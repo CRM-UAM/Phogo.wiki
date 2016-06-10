@@ -7,3 +7,5 @@ Phogo está basado en el lenguaje de programación Logo (y su tortuga) creado en
 Phogo coge las ideas de Logo y las integra con las posibilidades tecnológicas de hoy. La creación de una tortuga está al alcance de cada vez más personas gracias a la popularidad de la robótica y las impresoras 3D. La amplia difusión de los ordenadores facilitan que cualquiera pueda empezar a probar.
 
 El objetivo de este proyecto es dar una **tortuga de bajo coste** reproducible y que sea **fácil de utilizar con una librería de Python basada en los principios de Logo**. Además, añadir opciones de **accesibilidad** a la tortuga y crear una **completa guía de uso para alumnos y para docentes**.
+
+*Wiki y proyecto en construcción.*
