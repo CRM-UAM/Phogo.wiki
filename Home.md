@@ -8,4 +8,13 @@ Phogo coge las ideas de Logo y las integra con las posibilidades tecnológicas d
 
 El objetivo de este proyecto es dar una **tortuga de bajo coste** reproducible y que sea **fácil de utilizar con una librería de Python basada en los principios de Logo**. Además, añadir opciones de **accesibilidad** a la tortuga y crear una **completa guía de uso para alumnos y para docentes**.
 
+Con todo ello, los alumnos que sigan la actividad deberían ser capaces de:
+
+- Entender que un ordenador cumple las órdenes que un programador/a detalla previamente.
+- Uso de variables y funciones.
+- Entender las estructuras de control de flujo: 
+    1. Saltos condicionales en el código.
+    2. Bucles deterministas.
+- Utilizar funciones para agrupar y reutilizar código.
+
 *Wiki y proyecto en construcción.*
