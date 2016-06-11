@@ -29,9 +29,9 @@ Idealmente, la función de `UsarTortugaNumero(int)` no existiría.
 
 *Más ejemplos en el futuro.*
 
-# Interfaz
+# Interfaz con el usuario final.
 
-Aquí se detallan todas las funciones de la biblioteca y una breve descripción para cada una de ellas:
+Aquí se detallan todas las funciones de la biblioteca y una breve descripción para cada una de ellas. Es importante recordar que la mayoría de ellas se dedican exclusivamente a mandar al [interprete](https://github.com/CRM-UAM/Phogo/wiki/Interprete/) una orden por BT. El listado de ordenes y el protocolo está explicado en el [interprete](https://github.com/CRM-UAM/Phogo/wiki/Interprete/).
 
 ## Funciones básicas de movimiento:
 
@@ -42,10 +42,12 @@ Aquí se detallan todas las funciones de la biblioteca y una breve descripción 
 
 ## Funciones relativas al pintado:
 
-- `EmpezarADejarRastro()`:
-- `TerminarDeDejarRastro()`:
+- `EmpezarADejarRastro()`: Si la tortuga usar el rotulador, lo deja caer y empieza a pintar cada vez que se mueva. Si utiliza punzón, empieza a bajara y subir a intervalos regulares.
+- `TerminarDeDejarRastro()`: El rotulador sube o el punzón ya no baja más.
 
 ## Funciones de configuración (idealmente, no existen):
 
-- `UtilizarRotulador()/UtilizarPunzón()`:
-- `UtilizarTortugaNumero(int)`:
+Este grupo de funciones son las únicas que no se dedican exclusivamente a mandar información al [interprete](https://github.com/CRM-UAM/Phogo/wiki/Interprete/).
+
+- `UtilizarRotulador()/UtilizarPunzón()`: Comunica a la tortuga qué sistema está usando para saber si debe dejarlo bajo (rotulador) o debe estar subiendo y bajando (punzón).
+- `UtilizarTortugaNumero(int)`: Establece comunicación con una tortuga determinada.
