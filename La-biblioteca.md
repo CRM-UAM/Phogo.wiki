@@ -1,4 +1,4 @@
-#Objetivos y guías de diseño:
+# Objetivos y guías de diseño:
 
 Crear una biblioteca Python que sea capaz de mandar ordenes por BT a la tortuga con una interfaz para el usuario muy sencilla inspirada en Logo.
 
@@ -6,9 +6,9 @@ La biblioteca debe ser fácil de usar pero no por ello menos potente para los us
 
 Debe ser lo más transparente al usuario final toda la comunicación con la tortuga y todo el manejo del hardware. Así mismo, debe poder ser utilizada y puesta en marcha por un usuario sin demasiados conocimientos informáticos (idealmente el propio alumno, pero opcionalmente el profesor).
 
-#Ejemplos de uso desde la perspectiva de un usuario final:
+# Ejemplos de uso desde la perspectiva de un usuario final:
 
-##1. Cuadrado
+## 1. Cuadrado
 Un fichero Python con solo el siguiente código debería dibujar un cuadrado en el suelo:
 
     import Phogo
@@ -26,3 +26,26 @@ Un fichero Python con solo el siguiente código debería dibujar un cuadrado en 
     Avanzar()
 
 Idealmente, la función de `UsarTortugaNumero(int)` no existiría.
+
+*Más ejemplos en el futuro.*
+
+# Interfaz
+
+Aquí se detallan todas las funciones de la biblioteca y una breve descripción para cada una de ellas:
+
+## Funciones básicas de movimiento:
+
+- `Avanzar(int)`: La tortuga se desplaza hacia delante tantos "pasos" como se especifiquen por parámetro. Si no se especifica nada, avanza un valor por defecto.
+- `GirarDerecha()`: La tortuga gira 90º en sentido horario.
+- `GirarIzquierda()`: La tortuga gira 90º en sentido antihorario.
+- `Girar(int)`: La tortuga gira en sentido horario tantos grados como se especifique por parámetro. Se aceptan números negativos y si `abs(parámetro) > 360`, da más de una vuelta.
+
+## Funciones relativas al pintado:
+
+- `EmpezarADejarRastro()`:
+- `TerminarDeDejarRastro()`:
+
+## Funciones de configuración (idealmente, no existen):
+
+- `UtilizarRotulador()/UtilizarPunzón()`:
+- `UtilizarTortugaNumero(int)`:
