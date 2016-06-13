@@ -18,3 +18,10 @@ Con todo ello, los alumnos que sigan la actividad deberían ser capaces de:
 - Utilizar funciones para agrupar y reutilizar código.
 
 *Wiki y proyecto en construcción.*
+
+
+Otros proyectos similares
+--
+* http://www.3ders.org/articles/20151026-build-a-3d-printed-arduino-powered-robot-which-can-draw-and-write.html
+* http://tomidufva.com/drawing-robot/
+* https://github.com/bjpirt/turtle_logo
