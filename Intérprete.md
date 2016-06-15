@@ -12,6 +12,6 @@ El intérprete es la parte de código que se ejecuta sobre la placa de la tortug
 - Retroceder (Back): `BK X -> OK`
 - Girar izquierda (Left): `LT X -> OK`
 - Girar derecha (Right): `RT X -> OK`
-- Empezar a dejar rastro (Pen up): `PU -> OK`
-- Terminar de dejar rastro (Pen down): `PD -> OK`
+- Empezar a dejar rastro (Pen down): `PD -> OK`
+- Terminar de dejar rastro (Pen up): `PU -> OK`
 - Sensor de distancia (Obstacle): `OE -> X`
