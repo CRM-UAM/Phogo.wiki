@@ -10,7 +10,7 @@ El protocolo de comunicación entre biblioteca e intérprete es muy sencillo. Un
 
 Este es el listado de todos los comandos posibles. A la izquierda de la flecha, lo que la biblioteca manda. A la derecha, lo que el intérprete devuelve. `X` representa un número natural. `OK` es una cadena de confirmación.
 
-- Avanzar (Foward): `FD X -> OK`
+- Avanzar (Forward): `FD X -> OK`
 - Retroceder (Back): `BK X -> OK`
 - Girar izquierda (Left): `LT X -> OK`
 - Girar derecha (Right): `RT X -> OK`
