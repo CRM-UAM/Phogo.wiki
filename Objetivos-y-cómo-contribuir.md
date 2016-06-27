@@ -8,3 +8,7 @@ El proyecto se divide en cuatro módulos principales:
 Cada módulo tiene un directorio en el repositorio y una sección en la wiki. Las guías de uso e instrucciones de cada montaje estarán en la wiki, mientras que el código en el repositorio.
 
 La organización se llevará a través del sistema de issues de Github. Metete en la [página de issues](https://github.com/CRM-UAM/Phogo/issues), mira los que hay y ¡asignate alguno interesante!
+
+## ¿Cómo instalar el software?
+
+Si intentas ejecutar la biblioteca, te dirá que es necesario instalar pybluez. Si estás en linux, es posible que para instalar pybluez necesites instalar con el gestor de paquetes del sistema python3-dev y libbluetooth-dev.
