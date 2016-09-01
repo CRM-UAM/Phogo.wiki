@@ -1,0 +1,1 @@
+![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/1_all_parts1.jpg)
