@@ -72,8 +72,8 @@ _Technical details: The gyroscope module is powered through the analog pins, the
 =
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/7_ultrasound_1.jpg)  
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/7_ultrasound_2.jpg)  
-![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/7_ultrasound_3.jpg)  
 **Important:** Make sure the colors match what you see in the picture.  
+![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/7_ultrasound_3.jpg)  
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/7_ultrasound_4.jpg)  
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/7_ultrasound_5.jpg)  
 
@@ -88,7 +88,7 @@ _Technical details: The gyroscope module is powered through the analog pins, the
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/8_connections_6.jpg)  
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/8_connections_7.jpg)  
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/8_connections_8.jpg)  
-Remember that a tidy robot will be more fun to play with :-)  
+Tidy-up the cables with some tape. Remember that a tidy robot will be more fun to play with :-)  
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/8_connections_9.jpg)  
 
 8 - Assemble the wheels
@@ -96,8 +96,8 @@ Remember that a tidy robot will be more fun to play with :-)
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/9_wheels_1.jpg)  
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/9_wheels_2.jpg)  
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/9_wheels_3.jpg)  
-![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/9_wheels_4.jpg)  
 **Important:** Do not tighten the screws too much, if you do, the wheel will be difficult to turn and the robot will not be able to walk properly.  
+![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/9_wheels_4.jpg)  
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/9_wheels_5.jpg)  
 
 
@@ -106,18 +106,10 @@ Remember that a tidy robot will be more fun to play with :-)
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/10_battery_1.jpg)  
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/10_battery_2.jpg)  
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/10_battery_3.jpg)  
-**Important:** Do not turn on the robot yet. We will need to program it first by connecting it to a computer. We will do this in [the next part](How to use a Phogo robot?).  
+**Important:** Do not turn-on the robot yet. We will need to program it first by connecting it to a computer. We will do this in [[How to use a Phogo robot?]].  
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/10_battery_4.jpg)  
 
-
-10 - Mount the marker pen
-=
-![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/11_penHolder_1.jpg)  
-**Important:** ONLY use a dry-wipe marker, be careful not to stain the table O:-)  
-![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/11_penHolder_2.jpg)  
-![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/11_penHolder_3.jpg)  
-Make sure the tip does not touch the table when the pen motor is up.  
-![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/11_penHolder_4.jpg)  
+![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/assembled_noPen.jpg)  
 
 Perfect! Congratulations for building your first Phogo robot!
 =
