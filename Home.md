@@ -29,7 +29,10 @@ Learn how to use it!
 Here is [[How to use a Phogo robot?]]
 
 
-Otros proyectos similares
+![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/photo9010957807364952.jpg)  
+
+
+Other similar projects
 --
 * http://www.3ders.org/articles/20151026-build-a-3d-printed-arduino-powered-robot-which-can-draw-and-write.html
 * http://tomidufva.com/drawing-robot/
