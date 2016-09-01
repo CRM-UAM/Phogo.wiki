@@ -81,10 +81,19 @@ _Technical details: The gyroscope module is powered through the analog pins, the
 7 - Connect everything to the control board
 =
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/8_connections_1.jpg)  
-![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/8_connections_2.jpg)  
+
+1. Pen-up servo motor
+2. Right servo motor
+3. Left servo motor
+
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/8_connections_3.jpg)  
-![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/8_connections_4.jpg)  
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/8_connections_5.jpg)  
+
+4. Ultrasound GND
+5. Ultrasound +5V
+6. Ultrasound TRIGGER
+7. Ultrasound ECHO
+
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/8_connections_6.jpg)  
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/8_connections_7.jpg)  
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/8_connections_8.jpg)  
