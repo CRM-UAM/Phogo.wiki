@@ -17,3 +17,7 @@ TO-DO:
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/11_penHolder_3.jpg)  
 Make sure the tip does not touch the table when the pen motor is up.  
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/11_penHolder_4.jpg)  
+
+Awesome!
+=
+![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/photo9010957807364952.jpg)  
