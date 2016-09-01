@@ -20,4 +20,4 @@ Make sure the tip does not touch the table when the pen motor is up.
 
 Awesome!
 =
-![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/photo9010957807364952.jpg)  
+![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/phogo_drawing_square.jpg)  
