@@ -16,9 +16,8 @@ First you need to get the following parts:
 11. Zip-ties
 12. Dry-wipe marker pen
 
-1 - Assembly of the motors
+1 - Assemble the main motors
 =
-
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/2_motors_1.jpg)  
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/2_motors_2.jpg)  
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/2_motors_3.jpg)  
@@ -30,6 +29,10 @@ First you need to get the following parts:
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/2_motors_9.jpg)  
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/2_motors_10.jpg)  
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/2_motors_11.jpg)  
+
+
+2 - Mount the servo for the pen lifter
+=
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/3_penServo_1.jpg)  
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/3_penServo_2.jpg)  
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/3_penServo_3.jpg)  
@@ -38,22 +41,42 @@ First you need to get the following parts:
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/3_penServo_6.jpg)  
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/3_penServo_7.jpg)  
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/3_penServo_8.jpg)  
+
+
+3 - Add a zip-tie, it will be the battery holder!
+=
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/4_batteryHolder_1.jpg)  
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/4_batteryHolder_2.jpg)  
+
+
+4 - Screw the control board in place
+=
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/5_controlBoard_1.jpg)  
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/5_controlBoard_2.jpg)  
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/5_controlBoard_3.jpg)  
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/5_controlBoard_4.jpg)  
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/5_controlBoard_5.jpg)  
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/5_controlBoard_6.jpg)  
+
+
+5 - Connect the gyroscope module
+=
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/6_gyroscope_1.jpg)  
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/6_gyroscope_2.jpg)  
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/6_gyroscope_3.jpg)  
+
+
+6 - Mount the ultrasound distance sensor
+=
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/7_ultrasound_1.jpg)  
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/7_ultrasound_2.jpg)  
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/7_ultrasound_3.jpg)  
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/7_ultrasound_4.jpg)  
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/7_ultrasound_5.jpg)  
+
+
+7 - Connect everything to the control board
+=
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/8_connections_1.jpg)  
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/8_connections_2.jpg)  
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/8_connections_3.jpg)  
@@ -63,17 +86,31 @@ First you need to get the following parts:
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/8_connections_7.jpg)  
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/8_connections_8.jpg)  
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/8_connections_9.jpg)  
+
+8 - Assemble the wheels
+=
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/9_wheels_1.jpg)  
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/9_wheels_2.jpg)  
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/9_wheels_3.jpg)  
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/9_wheels_4.jpg)  
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/9_wheels_5.jpg)  
+
+
+9 - Connect the battery
+=
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/10_battery_1.jpg)  
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/10_battery_2.jpg)  
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/10_battery_3.jpg)  
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/10_battery_4.jpg)  
+
+
+10 - Mount the marker pen
+=
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/11_penHolder_1.jpg)  
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/11_penHolder_2.jpg)  
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/11_penHolder_3.jpg)  
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/11_penHolder_4.jpg)  
-![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/12_powerOn_1.jpg)  
+
+Perfect! Congratulations for building your first Phogo robot!
+=
+Fun times ahead! Continue to [robot calibration](Basic robot calibration)
