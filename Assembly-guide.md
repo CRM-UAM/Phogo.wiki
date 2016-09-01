@@ -5,7 +5,7 @@ First you need to get the following parts:
 
 1. 3D-printed Phogo robot chassis ([STL](https://raw.githubusercontent.com/CRM-UAM/Phogo/master/3D_design/robot.stl), right-click->save as)
 2. 3D-printed pen holder ([STL](https://github.com/CRM-UAM/Phogo/raw/master/3D_design/pen_holder.stl), right-click->save as)
-3. 3D-printed pair of wheels ([STL](https://github.com/CRM-UAM/Phogo/raw/master/3D_design/wheel.stl), right-click->save as), and rubber tire (O-ring)
+3. 3D-printed pair of wheels ([STL](https://github.com/CRM-UAM/Phogo/raw/master/3D_design/wheel.stl), right-click->save as), and rubber tire (O-ring, [get them here](http://www.ebay.com/sch/i.html?_nkw=o+ring+40mm))
 4. Ultrasound distance sensor (HC-SR04, [get it here](http://www.ebay.com/sch/i.html?_nkw=HC-SR04))
 5. Gyroscope module (MPU6050, [get it here](http://www.ebay.com/sch/i.html?_nkw=mpu-6050))
 6. Controller board "bq ZUM" (Arduino with bluetooth and 3Amp power supply) ([get it here](https://www.pccomponentes.com/bq-zum-core-placa-arduino))
