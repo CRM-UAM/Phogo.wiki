@@ -1,4 +1,4 @@
-<table border="0">
+<table border="0" style="width:100%">
   <tr>
     <td><a href="http://www.eps.uam.es/"><img src="https://github.com/CRM-UAM/CRM-UAM.github.io/blob/master/imagenes_web/logo-eps.png" width="200" alt="Escuela Politécnica Superior"></a></td>
     <td><a href="http://www.uam.es/"><img src="https://github.com/CRM-UAM/CRM-UAM.github.io/blob/master/imagenes_web/logo-uam.png" width="200" alt="Universidad Autónoma de Madrid"></a></td>
