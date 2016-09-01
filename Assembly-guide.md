@@ -2,11 +2,11 @@ So you want to build your own Phogo robot? Here is how! First you need to get th
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/1_all_parts_2.jpg)  
 
 1. 3D-printed Phogo robot chassis ([STL](https://raw.githubusercontent.com/CRM-UAM/Phogo/master/3D_design/robot.stl), right-click->save as)
-2. 3D-printed pen holder
-3. 3D-printed pair of wheels, and rubber tire (O-ring)
-4. Ultrasound distance sensor
-5. Gyroscope module (MPU6050)
-6. Controller board "bq ZUM" (Arduino with bluetooth and 3Amp power supply)
+2. 3D-printed pen holder ([STL](https://github.com/CRM-UAM/Phogo/raw/master/3D_design/pen_holder.stl), right-click->save as)
+3. 3D-printed pair of wheels ([STL](https://github.com/CRM-UAM/Phogo/raw/master/3D_design/wheel.stl), right-click->save as), and rubber tire (O-ring)
+4. Ultrasound distance sensor (HC-SR04, [buy](http://www.ebay.com/sch/i.html?_nkw=HC-SR04))
+5. Gyroscope module (MPU6050, [buy](http://www.ebay.com/sch/i.html?_nkw=mpu-6050))
+6. Controller board "bq ZUM" (Arduino with bluetooth and 3Amp power supply) ([buy](https://www.pccomponentes.com/bq-zum-core-placa-arduino))
 7. Screws, nuts and spacers to hold the controller board
 8. Battery and connector cable
 9. Mini servo motor for the pen-lift mechanism 
