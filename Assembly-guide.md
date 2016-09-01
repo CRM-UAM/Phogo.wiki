@@ -52,6 +52,7 @@ First you need to get the following parts:
 4 - Screw the control board in place
 =
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/5_controlBoard_1.jpg)  
+Two big nuts are used as **spacers.** You could use small pieces of tube instead.  
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/5_controlBoard_2.jpg)  
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/5_controlBoard_3.jpg)  
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/5_controlBoard_4.jpg)  
@@ -64,6 +65,7 @@ First you need to get the following parts:
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/6_gyroscope_1.jpg)  
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/6_gyroscope_2.jpg)  
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/6_gyroscope_3.jpg)  
+__Technical details: The gyroscope module is powered through the analog pins, they are set-up as digital outputs, one of them to 5V and the other to 0V (GND). It is possible because the module needs very little power. This is done only to save space and simplify assembly.__  
 
 
 6 - Mount the ultrasound distance sensor
@@ -71,6 +73,7 @@ First you need to get the following parts:
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/7_ultrasound_1.jpg)  
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/7_ultrasound_2.jpg)  
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/7_ultrasound_3.jpg)  
+**Important:** Make sure the colors match what you see in the picture.  
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/7_ultrasound_4.jpg)  
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/7_ultrasound_5.jpg)  
 
@@ -85,6 +88,7 @@ First you need to get the following parts:
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/8_connections_6.jpg)  
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/8_connections_7.jpg)  
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/8_connections_8.jpg)  
+Remember that a tidy robot will be more fun to play with :-)  
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/8_connections_9.jpg)  
 
 8 - Assemble the wheels
@@ -93,6 +97,7 @@ First you need to get the following parts:
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/9_wheels_2.jpg)  
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/9_wheels_3.jpg)  
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/9_wheels_4.jpg)  
+**Important:** Do not tighten the screws too much, if you do, the wheel will be difficult to turn and the robot will not be able to walk properly.  
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/9_wheels_5.jpg)  
 
 
@@ -101,16 +106,19 @@ First you need to get the following parts:
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/10_battery_1.jpg)  
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/10_battery_2.jpg)  
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/10_battery_3.jpg)  
+**Important:** Do not turn on the robot yet. We will need to program it first by connecting it to a computer. We will do this in [the next part](How to use a Phogo robot?).  
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/10_battery_4.jpg)  
 
 
 10 - Mount the marker pen
 =
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/11_penHolder_1.jpg)  
+**Important:** ONLY use a dry-wipe marker, be careful not to stain the table O:-)  
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/11_penHolder_2.jpg)  
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/11_penHolder_3.jpg)  
+Make sure the tip does not touch the table when the pen motor is up.  
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/11_penHolder_4.jpg)  
 
 Perfect! Congratulations for building your first Phogo robot!
 =
-Fun times ahead! Continue to [robot calibration](Basic robot calibration)
+Fun times ahead! Continue to [[How to use a Phogo robot?]]
