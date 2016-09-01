@@ -1,4 +1,4 @@
-#La wiki del proyecto Phogo!
+#¡La wiki del proyecto Phogo!
 
 **Phogo** es un proyecto educativo que está siendo desarrollado por el Club de Robótica-Mecatrónica de la Universidad Autónoma de Madrid. Si quieres conocer más cobre el club, puedes visitar nuestra [página web](http://crm.ii.uam.es).
 
@@ -18,6 +18,15 @@ Con todo ello, los alumnos que sigan la actividad deberían ser capaces de:
 - Utilizar funciones para agrupar y reutilizar código.
 
 *Wiki y proyecto en construcción.*
+
+
+Build your own Phogo robot!
+=
+Here is the [[Assembly guide]]
+
+Learn how to use it!
+=
+Here is [[How to use a Phogo robot?]]
 
 
 Otros proyectos similares
