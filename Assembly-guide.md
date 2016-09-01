@@ -1,4 +1,6 @@
-So you want to build your own Phogo robot? Here is how! First you need to get the following parts:
+**So you want to build your own Phogo robot? Here is how!**
+
+First you need to get the following parts:
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/1_all_parts_2.jpg)  
 
 1. 3D-printed Phogo robot chassis ([STL](https://raw.githubusercontent.com/CRM-UAM/Phogo/master/3D_design/robot.stl), right-click->save as)
