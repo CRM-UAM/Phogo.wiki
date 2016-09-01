@@ -16,6 +16,9 @@ First you need to get the following parts:
 11. Zip-ties
 12. Dry-wipe marker pen
 
+1 - Assembly of the motors
+=
+
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/2_motors_1.jpg)  
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/2_motors_2.jpg)  
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/2_motors_3.jpg)  
