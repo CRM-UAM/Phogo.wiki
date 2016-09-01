@@ -29,7 +29,7 @@ Learn how to use it!
 Here is [[How to use a Phogo robot?]]
 
 
-![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/photo9010957807364952.jpg)  
+![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/phogo_drawing_square.jpg)  
 
 
 Other similar projects
