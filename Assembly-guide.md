@@ -65,7 +65,7 @@ Two big nuts are used as **spacers.** You could use small pieces of tube instead
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/6_gyroscope_1.jpg)  
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/6_gyroscope_2.jpg)  
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/6_gyroscope_3.jpg)  
-__Technical details: The gyroscope module is powered through the analog pins, they are set-up as digital outputs, one of them to 5V and the other to 0V (GND). It is possible because the module needs very little power. This is done only to save space and simplify assembly.__  
+_Technical details: The gyroscope module is powered through the analog pins, they are set-up as digital outputs, one of them to 5V and the other to 0V (GND). It is possible because the module needs very little power. This is done only to save space and simplify assembly._  
 
 
 6 - Mount the ultrasound distance sensor
