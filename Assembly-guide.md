@@ -5,7 +5,7 @@ First you need to get the following parts:
 
 1. 3D-printed Phogo robot chassis ([STL](https://raw.githubusercontent.com/CRM-UAM/Phogo/master/3D_design/phogo.stl), right-click->save as)
 2. 3D-printed pen holder ([STL](https://github.com/CRM-UAM/Phogo/raw/master/3D_design/pen_holder.stl), right-click->save as)
-3. 3D-printed pair of wheels ([STL](https://github.com/CRM-UAM/Phogo/raw/master/3D_design/wheel.stl), right-click->save as), and rubber tire (O-ring, [get them here](http://www.ebay.com/sch/i.html?_nkw=o+ring+40mm))
+3. 3D-printed pair of wheels ([STL](https://github.com/CRM-UAM/Phogo/raw/master/3D_design/wheel.stl), right-click->save as), and rubber tire (O-ring, [get them here](http://www.ebay.com/sch/i.html?_nkw=o+ring+40mm), ~$1 both)
 4. Ultrasound distance sensor (HC-SR04 or similar, [get it here](http://www.ebay.com/sch/i.html?_nkw=HC-SR04)) ~$3
 5. Gyroscope module (MPU6050, [get it here](http://www.ebay.com/sch/i.html?_nkw=mpu-6050)) ~$3
 6. "bq ZUM" or "bq ZUM core" controller board (Arduino with bluetooth and 3Amp power supply) ([get it here](https://www.pccomponentes.com/bq-zum-core-placa-arduino)) ~$40
@@ -15,6 +15,8 @@ First you need to get the following parts:
 10. Two continuous-rotation servo motors (SM-S4303R or similar, [get them here](http://www.ebay.com/sch/i.html?_nkw=SM-S4303R)) ~$9 each
 11. Zip-ties ~$1
 12. Dry-wipe marker pen (approx 16-17mm thick) ~$3
+
+The total estimated build cost is $81 per robot (excluding 3D-printer material).
 
 1 - Assemble the main motors
 =
