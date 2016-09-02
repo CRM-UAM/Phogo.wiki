@@ -12,7 +12,7 @@ First you need to get the following parts:
 7. Screws, nuts and spacers to hold the controller board
 8. Battery and connector cable ([get it here](http://www.ebay.com/sch/i.html?_nkw=9v+jack))
 9. Mini servo motor for the pen-lift mechanism (HD-1160A or similar, [get it here](http://www.ebay.com/sch/i.html?_nkw=HD-1160A))
-10. Two continuous-rotation servo motors (SM-S4303R, [get them here](http://www.ebay.com/sch/i.html?_nkw=2x+SM-S4303R))
+10. Two continuous-rotation servo motors (SM-S4303R or similar, [get them here](http://www.ebay.com/sch/i.html?_nkw=2x+SM-S4303R))
 11. Zip-ties
 12. Dry-wipe marker pen
 
