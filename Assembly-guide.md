@@ -3,16 +3,16 @@
 First you need to get the following parts:
 ![](https://github.com/CRM-UAM/Phogo/blob/master/Media_files/tutorial/assembly/1_all_parts_2.jpg)  
 
-1. 3D-printed Phogo robot chassis ([STL](https://raw.githubusercontent.com/CRM-UAM/Phogo/master/3D_design/robot.stl), right-click->save as)
+1. 3D-printed Phogo robot chassis ([STL](https://raw.githubusercontent.com/CRM-UAM/Phogo/master/3D_design/phogo.stl), right-click->save as)
 2. 3D-printed pen holder ([STL](https://github.com/CRM-UAM/Phogo/raw/master/3D_design/pen_holder.stl), right-click->save as)
 3. 3D-printed pair of wheels ([STL](https://github.com/CRM-UAM/Phogo/raw/master/3D_design/wheel.stl), right-click->save as), and rubber tire (O-ring, [get them here](http://www.ebay.com/sch/i.html?_nkw=o+ring+40mm))
 4. Ultrasound distance sensor (HC-SR04, [get it here](http://www.ebay.com/sch/i.html?_nkw=HC-SR04))
 5. Gyroscope module (MPU6050, [get it here](http://www.ebay.com/sch/i.html?_nkw=mpu-6050))
-6. Controller board "bq ZUM" (Arduino with bluetooth and 3Amp power supply) ([get it here](https://www.pccomponentes.com/bq-zum-core-placa-arduino))
+6. "bq ZUM" or "bq ZUM core" controller board (Arduino with bluetooth and 3Amp power supply) ([get it here](https://www.pccomponentes.com/bq-zum-core-placa-arduino))
 7. Screws, nuts and spacers to hold the controller board
 8. Battery and connector cable ([get it here](http://www.ebay.com/sch/i.html?_nkw=9v+jack))
-9. Mini servo motor for the pen-lift mechanism ([get it here](http://www.ebay.com/sch/i.html?_nkw=mini+servo))
-10. Two continuous-rotation servo motors ([get them here](www.ebay.com/sch/i.html?_nkw=continuous+servo))
+9. Mini servo motor for the pen-lift mechanism (HD-1160A or similar, [get it here](http://www.ebay.com/sch/i.html?_nkw=HD-1160A))
+10. Two continuous-rotation servo motors (SM-S4303R, [get them here](http://www.ebay.com/sch/i.html?_nkw=2x+SM-S4303R))
 11. Zip-ties
 12. Dry-wipe marker pen
 
